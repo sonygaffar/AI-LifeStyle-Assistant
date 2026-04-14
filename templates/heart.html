@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Heart Disease</title>
+
+<style>
+body{
+font-family:Arial;
+background:#f5f7ff;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+margin:0;
+}
+
+.card{
+background:white;
+padding:25px;
+width:400px;
+border-radius:15px;
+box-shadow:0px 0px 10px rgba(0,0,0,0.1);
+}
+
+input, select{
+width:100%;
+padding:10px;
+margin:8px 0;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#4a6cf7;
+color:white;
+border:none;
+border-radius:8px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h2>Heart Disease Prediction</h2>
+
+<form action="/predict_heart" method="POST">
+
+<label>Age</label>
+<input name="age" type="number">
+
+<label>Chest Pain Type</label>
+<select name="cp">
+    <option value="0">Typical Angina</option>
+    <option value="1">Atypical Angina</option>
+    <option value="2">Non-anginal Pain</option>
+    <option value="3">Asymptomatic</option>
+</select>
+
+<label>Cholesterol</label>
+<input name="chol" type="number">
+
+<label>Blood Pressure</label>
+<input name="bp" type="number">
+
+<button type="submit">Predict</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

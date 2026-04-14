@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Heart Disease Prediction</title>
+
+<style>
+body{
+font-family:Arial;
+background:#f5f7ff;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+margin:0;
+}
+
+.card{
+background:white;
+padding:25px;
+width:400px;
+border-radius:15px;
+box-shadow:0px 0px 10px rgba(0,0,0,0.1);
+}
+
+h2{
+text-align:center;
+margin-bottom:15px;
+}
+
+label{
+font-size:14px;
+font-weight:bold;
+}
+
+input, select{
+width:100%;
+padding:10px;
+margin:8px 0;
+border-radius:8px;
+border:1px solid #ccc;
+outline:none;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#4a6cf7;
+color:white;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+margin-top:10px;
+}
+
+button:hover{
+background:#3a5bd9;
+}
+
+.back{
+display:block;
+text-align:left;
+margin-bottom:10px;
+text-decoration:none;
+color:#4a6cf7;
+font-weight:bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<a class="back" href="/dashboard">← Back to Dashboard</a>
+
+<h2>Heart Disease Prediction</h2>
+
+<form action="/predict_heart" method="POST">
+
+<label>Age</label>
+<input type="number" name="age" required>
+
+<label>Chest Pain Type</label>
+<select name="cp" required>
+    <option value="0">Typical Angina</option>
+    <option value="1">Atypical Angina</option>
+    <option value="2">Non-anginal Pain</option>
+    <option value="3">Asymptomatic</option>
+</select>
+
+<label>Cholesterol</label>
+<input type="number" name="chol" required>
+
+<label>Blood Pressure</label>
+<input type="number" name="bp" required>
+
+<button type="submit">Predict</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

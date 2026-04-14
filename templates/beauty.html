@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Beauty AI Assistant</title>
+
+<style>
+body{
+font-family:Arial;
+background:#f5f7ff;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+margin:0;
+}
+
+.card{
+background:white;
+padding:25px;
+width:400px;
+border-radius:15px;
+box-shadow:0px 0px 10px rgba(0,0,0,0.1);
+}
+
+input, select{
+width:100%;
+padding:10px;
+margin:8px 0;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#4a6cf7;
+color:white;
+border:none;
+border-radius:8px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h2>AI Beauty Assistant</h2>
+
+<form action="/beauty_predict" method="POST">
+
+<label>Skin Type</label>
+<select name="skin">
+<option value="oily">Oily</option>
+<option value="dry">Dry</option>
+<option value="normal">Normal</option>
+<option value="combination">Combination</option>
+</select>
+
+<label>Skin Problem</label>
+<select name="problem">
+<option value="acne">Acne</option>
+<option value="dark spots">Dark Spots</option>
+<option value="dark circles">Dark Circles</option>
+<option value="none">None</option>
+</select>
+
+<button type="submit">Get Beauty Plan</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

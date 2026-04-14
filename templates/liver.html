@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Liver Disease</title>
+
+<style>
+body{
+font-family:Arial;
+background:#f5f7ff;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+margin:0;
+}
+
+.card{
+background:white;
+padding:25px;
+width:400px;
+border-radius:15px;
+box-shadow:0px 0px 10px rgba(0,0,0,0.1);
+}
+
+input, select{
+width:100%;
+padding:10px;
+margin:8px 0;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#4a6cf7;
+color:white;
+border:none;
+border-radius:8px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h2>Liver Disease Prediction</h2>
+
+<form action="/predict_liver" method="POST">
+
+<label>Alcohol Intake</label>
+<select name="alcohol">
+<option value="0">No</option>
+<option value="1">Yes</option>
+</select>
+
+<label>Bilirubin</label>
+<input name="bilirubin" type="number">
+
+<button type="submit">Predict</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
